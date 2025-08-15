@@ -1,0 +1,52 @@
+body {
+  background: #111;
+  color: #ffbb00;
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  text-align: center;
+  background: #222;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #555;
+  width: 300px;
+}
+
+.color-selectors input {
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  border: none;
+  cursor: pointer;
+  border-radius: 9px;
+}
+
+.gradient-box {
+  height: 100px;
+  border-radius: 8px;
+  margin: 20px 0;
+  border: 2px solid #fff;
+}
+
+button {
+    padding: 10px 20px;
+  border: none;
+  background: #e50914;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+#copyMsg {
+  color: #00ff99;
+  margin-top: 10px;
+}
+
